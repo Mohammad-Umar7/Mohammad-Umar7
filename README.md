@@ -73,7 +73,7 @@ I'm a Software Engineering student in Abu Dhabi who builds AI products the whole
 
 | Category | Proof of work |
 |---|---|
-| 🤖 **Agentic AI Systems** | 11-agent LangGraph govtech engine ([SADDAD](https://github.com/Mohammad-Umar7/saddad)), a browser agent that turns one demonstration into a reusable, undoable automation ([repeat](https://github.com/Mohammad-Umar7/repeat)), live detection of coordinated AI-agent swarms ([mirage](https://github.com/Mohammad-Umar7/mirage)) |
+| 🤖 **Agentic AI Systems** | A browser agent that turns one demonstration into a reusable, undoable automation ([repeat](https://github.com/Mohammad-Umar7/repeat)), live detection of coordinated AI-agent swarms ([mirage](https://github.com/Mohammad-Umar7/mirage)) |
 | 📚 **RAG & Knowledge Tools** | University RAG chatbot with cited answers ([demo](https://ai-university-assistant-rag-chatbot.vercel.app/)), an assistant that can *unlearn* ([Aletheia](https://github.com/Mohammad-Umar7/aletheia)) |
 | 🏥 **Health AI** | Post-discharge patient follow-up on WhatsApp, in five languages, with triage and nurse escalation ([CareLoop](https://github.com/Mohammad-Umar7/CareLoop) · [live](https://careloop-rust.vercel.app)) |
 | 👁️ **Computer Vision & On-Device ML** | Driver-fatigue detection with a CNN trained from scratch: 98.66% on unseen subjects, plus a native Android port ([drowsy-driver-detection](https://github.com/Mohammad-Umar7/drowsy-driver-detection)) |
@@ -209,19 +209,6 @@ I'm a Software Engineering student in Abu Dhabi who builds AI products the whole
 
 ## 🚢 Flagship Projects
 
-### 🏛️ SADDAD — 11-Agent AI Government Decision Engine
-
-<a href="https://github.com/Mohammad-Umar7/saddad"><img src="https://img.shields.io/badge/Code-saddad-181717?style=flat-square&logo=github" alt="code" /></a>
-<a href="https://housing-mocha.vercel.app/login"><img src="https://img.shields.io/badge/Live-Demo-2ea043?style=flat-square&logo=vercel&logoColor=white" alt="demo" /></a>
-
-> Compresses the UAE Ministry of Energy & Infrastructure's official **5-working-day** housing-arrears review into a **sub-10-second**, fully auditable AI decision.
-
-- **Problem →** manual officer review of rescheduling requests against a 6-rule governance rulebook.
-- **Solution →** a LangGraph StateGraph of 11 agents: PDF salary-certificate parsing with LLM field extraction, deterministic governance rules (G-01→G-06), a **Compliance Critic subgraph that can veto and force escalation**, a fairness check against historical decisions, bilingual EN/AR rationale, WhatsApp notification, and immutable audit logging.
-- **Built to scale →** service-agnostic engine, proven by a second federal service (visa renewal) running through the same pipeline — validated by **51 passing unit tests**.
-- ⚙️ `Next.js 16` `TypeScript` `LangGraph` `LangChain` `Groq · Llama 3.3 70B` `Supabase (Postgres + RLS)` `pdfjs-dist` `Twilio`
-- 💡 **Why it matters:** a working template for the UAE Federal Government's directive that AI handle 50% of services — with the audit trail regulators actually require.
-
 ### 🏥 CareLoop — Post-Discharge Patient Follow-Up on WhatsApp
 
 <a href="https://github.com/Mohammad-Umar7/CareLoop"><img src="https://img.shields.io/badge/Code-CareLoop-181717?style=flat-square&logo=github" alt="code" /></a>
@@ -325,7 +312,6 @@ I'm a Software Engineering student in Abu Dhabi who builds AI products the whole
 ## 🗂️ Featured Projects by Category
 
 **🤖 Agentic AI & RAG**
-- [`saddad`](https://github.com/Mohammad-Umar7/saddad) → **SADDAD** — 11-agent govtech decision engine · [live](https://housing-mocha.vercel.app/login)
 - [`repeat`](https://github.com/Mohammad-Umar7/repeat) → browser agent: show a workflow once, then press Tab to replay it, with one undo slider for the whole run
 - [`mirage`](https://github.com/Mohammad-Umar7/mirage) → Sybil resistance under AI-agent swarms: live coordination detection with evidence, plus correlation-weighted on-chain voting
 - [`aletheia`](https://github.com/Mohammad-Umar7/aletheia) → **Aletheia** — research assistant with auditable *unlearning*
@@ -419,7 +405,6 @@ I'm a Software Engineering student in Abu Dhabi who builds AI products the whole
 Mohammad-Umar7 · GitHub Ecosystem
 │
 ├── 🤖 Agentic AI & RAG
-│   ├── saddad                   → SADDAD · 11-agent government decision engine
 │   ├── repeat                   → browser agent that learns from one demonstration
 │   ├── mirage                   → detects coordinated AI-agent swarms, live
 │   └── aletheia                 → Aletheia · the assistant that can unlearn
