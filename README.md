@@ -385,8 +385,8 @@ I'm a Software Engineering student in Abu Dhabi who builds AI products the whole
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed to [Mohammad-Umar7/Mohammad-Umar7](https://github.com/Mohammad-Umar7/Mohammad-Umar7)
-2. ⬆️ Pushed to [Mohammad-Umar7/mahsool](https://github.com/Mohammad-Umar7/mahsool)
+1. ⬆️ Pushed to [Mohammad-Umar7/mahsool](https://github.com/Mohammad-Umar7/mahsool)
+2. ⬆️ Pushed to [Mohammad-Umar7/Mohammad-Umar7](https://github.com/Mohammad-Umar7/Mohammad-Umar7)
 3. ⬆️ Pushed to [Mohammad-Umar7/hah26-LastCommit](https://github.com/Mohammad-Umar7/hah26-LastCommit)
 4. ⬆️ Pushed to [Mohammad-Umar7/isnad](https://github.com/Mohammad-Umar7/isnad)
 5. ⬆️ Pushed to [Mohammad-Umar7/experiment-doctor](https://github.com/Mohammad-Umar7/experiment-doctor)
