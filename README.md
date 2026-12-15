@@ -385,8 +385,8 @@ I'm a Software Engineering student in Abu Dhabi who builds AI products the whole
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/Mohammad-Umar7/AI-University-Assistant-RAG-Chatbot/pull/1) in [Mohammad-Umar7/AI-University-Assistant-RAG-Chatbot](https://github.com/Mohammad-Umar7/AI-University-Assistant-RAG-Chatbot)
-2. ⬆️ Pushed to [Mohammad-Umar7/mahsool](https://github.com/Mohammad-Umar7/mahsool)
+1. ⬆️ Pushed to [Mohammad-Umar7/mahsool](https://github.com/Mohammad-Umar7/mahsool)
+2. 💪 Opened PR [#1](https://github.com/Mohammad-Umar7/AI-University-Assistant-RAG-Chatbot/pull/1) in [Mohammad-Umar7/AI-University-Assistant-RAG-Chatbot](https://github.com/Mohammad-Umar7/AI-University-Assistant-RAG-Chatbot)
 3. ⬆️ Pushed to [Mohammad-Umar7/Mohammad-Umar7](https://github.com/Mohammad-Umar7/Mohammad-Umar7)
 4. ⬆️ Pushed to [Mohammad-Umar7/hah26-LastCommit](https://github.com/Mohammad-Umar7/hah26-LastCommit)
 5. ⬆️ Pushed to [Mohammad-Umar7/isnad](https://github.com/Mohammad-Umar7/isnad)
